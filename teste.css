@@ -1,0 +1,29 @@
+.Mae{
+    background-color: rgb(253, 246, 161);
+    width: 700px;
+    height: 250px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.Filha1{
+      background-color: rgb(205, 170, 238);
+    width: 200px;
+    height: 200px;
+    
+}
+
+.Filha2{
+    background-color: rgb(238, 170, 185);
+    width: 200px;
+    height: 200px;
+    
+}
+
+.Filha3{
+      background-color: rgb(170, 174, 238);
+    width: 200px;
+    height: 200px;
+    
+}
